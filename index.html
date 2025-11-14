@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Carousel with Cards</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+       .featurette-img {
+    max-width: 100%;
+    height: auto;
+}
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Shopfinity</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Link</a></li>
+                    <li class="nav-item"><a class="nav-link disabled" href="#">Disabled</a></li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" style="width:200px" type="search" placeholder="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- carousel -->
+    <div id="carouselExampleDark" class="carousel carousel-dark slide mt-4" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+
+        </div>
+
+
+
+        <!-- First Slide -->
+        <div class="carousel-inner bg-body-secondary ">
+            <div class="carousel-item active ms-5  mb-5" data-bs-interval="3000">
+                <div class="container">
+                    <div class="row g-5">
+
+                        <div class="col-12 col-md-6 col-lg-4 ">
+                            <div class="card shadow bg-white rounded" style="width: 18rem;">
+                                <img style="width:287px; height:245px"
+                                    src="https://squaremountain.co.uk/wp-content/uploads/2018/06/Advertising-photography-d810-article.jpg"
+                                    class="card-img-top" alt="product1">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Professional DSLR Camera</h5>
+                                    <p class="card-text">Capture stunning high-resolution photos with advanced autofocus and crystal-clear imaging.</p>
+                                    <button class="btn btn-outline-success">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                        <div class="col-12 col-md-6 col-lg-4 ">
+                            <div class="card shadow bg-white rounded " style="width: 18rem;">
+                                <img style="width:287px; height:245px"
+                                    src="https://i.pinimg.com/736x/29/74/f9/2974f98a92a72b9afffa4e1275beef96.jpg"
+                                    class="card-img-top" alt="product2">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Men's Running Shoes</h5>
+                                    <p class="card-text">Comfortable, lightweight shoes perfect for daily running.</p>
+                                    <button class="btn btn-outline-success ">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-lg-4 ">
+                            <div class="card shadow bg-white rounded" style="width: 18rem;">
+                                <img style="width:287px; height:245px"
+                                    src="https://cloudfront.omsphoto.com/wp-content/uploads/2023/12/GucciGuilty59015.jpg"
+                                    class="card-img-top" alt="product2">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Gucci Guilty Perfume</h5>
+                                    <p class="card-text">A captivating, bold fragrance with rich notes that leave a lasting impression.</p>
+                                    <button class="btn btn-outline-success ">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div> <!--  -->
+            </div>
+
+
+            <!-- Second Slide -->
+
+            <div class="carousel-item  " data-bs-interval="3000">
+                <div class="container">
+                    <div class="row g-5">
+
+                        <div class="col-12 col-md-6 col-lg-4 ">
+                            <div class="card shadow bg-white rounded mb-5" style="width: 18rem;">
+                                <img style="width:287px; height:245px"
+                                    src="https://i.pinimg.com/736x/17/e0/69/17e06965f157df74da6dede49bc6554b.jpg"
+                                    class="card-img-top" alt="product2">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Lip Balm</h5>
+                                    <p class="card-text">Moisturizing lip balm that keeps your lips soft and hydrated all day</p>
+                                    <button class="btn btn-outline-success ">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-lg-4 ">
+                            <div class="card shadow bg-white rounded mb-5" style="width: 18rem;">
+                                <img style="width:287px; height:245px"
+                                    src="https://sabmadigital.com/wp-content/uploads/Photographie-de-produit-09.webp"
+                                    class="card-img-top" alt="product2">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Radiance Glow Serum</h5>
+                                    <p class="card-text">A nourishing serum that brightens, hydrates, and enhances your natural glow.</p>
+                                    <button class="btn btn-outline-success ">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-lg-4 ">
+                            <div class="card shadow bg-white rounded mb-5" style="width: 18rem;">
+                                <img style="width:287px; height:245px"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Kos8eEjHDuMCDnm0oJln6u5t-5RPNemHsw&s"
+                                    class="card-img-top" alt="product2">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Blanko Perfume</h5>
+                                    <p class="card-text">Experience the bold and refreshing fragrance of Blanko — crafted for elegance.</p>
+                                    <button class="btn btn-outline-success ">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+
+    <div class="container-marketing mt-5">
+        <div class="row text-center">
+
+            <div class=" col-lg-4  ">
+                <img width="50%" class="rounded-circle"
+                    src="https://www.prophotostudio.net/wp-content/uploads/2022/04/face_cream_photography.webp"
+                    alt="marketting 1">
+                <h1 class="fw-bold">Baylis and Harding</h1>
+                <p>
+                    Luxury hand wash with added moisturisers
+                    ins.
+                </p>
+                <p>
+                    <a class="btn btn-outline-success"href="#">view details</a>
+                </p>
+            </div>
+
+            <div class=" col-lg-4">
+                <img width="50%" class="rounded-circle" src="https://www.webyurt.com/images-o/images/flic.jpg"
+                    alt="marketting 1">
+                <h1 class="fw-bold">Baylis and Harding</h1>
+                <p>
+                    Luxury hand wash with added moisturisers
+
+                </p>
+                 <p>
+                    <a class="btn btn-outline-success"href="#">view details</a>
+                </p>
+            </div>
+
+            <div class=" col-lg-4">
+                <img width="50%" class="rounded-circle"
+                    src="https://img.freepik.com/premium-photo/cosmetic-moc-product-photography-organic-shampoo-minimal-organic-g-creative-collection-designs_1020495-46667.jpg"
+                    alt="marketting 1">
+                <h1 class="fw-bold">Baylis and Harding</h1>
+                <p>
+                    Luxury hand wash with added moisturisers
+
+                </p>
+                 <p>
+                    <a class="btn btn-outline-success"href="#">view details</a>
+                </p>
+            </div>
+
+        </div>
+
+
+        <hr class="featurette-divider">
+
+        <!-- FEATURETTE 1 -->
+        <div class="row featurette align-items-center">
+
+            <div class="col-md-6 ">
+                <h2 class="featurette-heading ms-5 mt-5">
+                    ION Audio Total PA Prime.
+                    <span class="text-muted">Powerful sound. Total control.</span>
+                </h2>
+
+                <p class="lead ms-5 mt-4">
+                    The ION Audio Total PA Prime is a 500-watt bi-amp Bluetooth speaker featuring acoustic optimization, dynamic LED lighting, app-based control, and a high-quality microphone—perfect for parties, events, and powerful music playback anywhere.
+                </p>
+            </div>
+
+            <div class="col-md-6  text-center py-5">
+                <img src="https://m.media-amazon.com/images/I/81J0GRfZPzL._AC_UF1000,1000_QL80_.jpg"
+                    alt="featurette image 1" class="featurette-img">
+            </div>
+
+        </div> <!-- END ROW 1 -->
+
+
+        <hr class="featurette-divider">
+
+
+        <!-- FEATURETTE 2 -->
+        <div class="row featurette align-items-center">
+
+            <div class="col-md-6 text-center py-5">
+                <img src="https://images-cdn.ubuy.co.in/63adb9a9130f207f7b5777b2-sony-playstation-5-disc-version-console.jpg"
+                    alt="featurette image 2" class="featurette-img">
+            </div>
+
+            <div class="col-md-6  ">
+                <h2 class="featurette-heading ms-5 mt-5">
+                    PlayStation 5.
+                    <span class="text-muted">Next-level gaming performance.</span>
+                </h2>
+
+                <p class="lead  ms-5 mt-4">
+                    perience ultra-fast load times, stunning 4K graphics, and immersive DualSense controller feedback
+                    with the PlayStation 5—built for the future of gaming.
+                </p>
+            </div>
+
+        </div> <!-- END ROW 2 -->
+
+
+        <hr class="featurette-divider">
+
+        <!-- FEATURETTE 3-->
+        <div class="row featurette align-items-center">
+
+            <div class="col-md-6 ">
+                <h2 class="featurette-heading ms-5 mt-5">
+                    Prestige Digi-Oven.
+                    <span class="text-muted">Smart cooking made effortless.</span>
+                </h2>
+
+                <p class="lead ms-5 mt-4">
+                    The Prestige Digi-Oven revolutionizes your cooking experience with 9 convenient digital preset
+                    menus, allowing you to prepare a wide range of dishes quickly, easily, and with perfect results
+                    every time.
+                </p>
+            </div>
+
+            <div class="col-md-6  text-center py-5">
+                <img src="https://shop.ttkprestige.com/media/catalog/product/6/5/6583-42325-IMG1.jpg"
+                    alt="featurette image 1" class="featurette-img">
+            </div>
+
+        </div> <!-- END ROW 3 -->
+
+        <hr class="featurette-divider">
+
+
+    </div>
+<!-- FOOTER -->
+ <footer>
+
+
+ </footer>
+<div class="container">
+<p class="float-end">
+    <a href="#">Back to top</a>
+</p>
+<p>
+    &copy;2017-2021 Company, Inc.
+   <a href="#"> Privacy</a>
+   <a href="#">Terms</a>
+   </a>
+</p>
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
